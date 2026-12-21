@@ -1,5 +1,7 @@
 # rowsmith-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-meiorz-rowsmith-mcp-3539f5ce/badge.svg)](https://www.tensorblock.co/mcp/servers/github-meiorz-rowsmith-mcp-3539f5ce)
+
 Seeded test data that does not change when you upgrade: pin the output version, and Rowsmith returns the same bytes for the same request and seed for as long as the service runs, checked by a golden test on every build. Fake test data from a schema, reproducible by seed. Free, no key. CSV, JSON or SQL, plus an MCP server for your agent.
 
 ```sh
